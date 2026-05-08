@@ -21,8 +21,8 @@ The project contains multiple pages such as Home, About, Courses, Teachers, Depa
 
 # Technologies Used
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 
 ---
 
