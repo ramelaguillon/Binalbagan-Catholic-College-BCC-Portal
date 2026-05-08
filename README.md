@@ -1,7 +1,5 @@
 # Binalbagan Catholic College (BCC) Portal
 
-# BCC Website
-
 ## Overview
 BCC Website is a simple educational website built using HTML and CSS only.  
 The project contains multiple pages such as Home, About, Courses, Teachers, Department, and Contact.
